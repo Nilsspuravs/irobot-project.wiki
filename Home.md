@@ -13,7 +13,7 @@ Es protu modelēt, izdomāt bezjēdzīgas idejas, programmēt kodu.
 ### Ko es esmu gatavs darīt?
 Es esmu gatavs ieguldīt savu laiku, un nepadoties ja kaut kas nesanāk.
 
-### kā es novēršīšu <pakaļa deg> un <viss ir slikti?> ?
+### Kā es sadalīšu pienākumus?
 Visu darīšu pats, kodu, ideju ierocim(metāla plaksne kas nolaižas kad sākas cīņa), tā izveidi
 
 ### kā es novēršīšu <pakaļa deg> un <viss ir slikti?> ?
