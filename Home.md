@@ -3,7 +3,7 @@
 Ideja ir izveidot robotu, kas var piedalīties irobot sumo cīņās.
 
 ## Piemērs
-https://i.ytimg.com/vi/ILmxEaxXt0k/maxresdefault.jpg
+http://www.mansrobots.lv/images/irobot_sumo.jpg
 
 Strādāšu es vienspats.
 
