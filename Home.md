@@ -29,6 +29,10 @@ Strādāšu es vienspats.
 ###                                                       26.03.2019
 Šodien es sapratu, ka es esmu izvēlējies grūtu tēmu, jo nav gatava koda piemēra irobot sumo robotam. Es atradu vairākus paraugus, kas man palīdzēja saprast kā programmēt irobotu, lai tas darītu to, ko es vēlos.
 
+--------------------------------------------------------------------------------------------------------------------------
+### 02.04.2019
+
+
 
 
 
