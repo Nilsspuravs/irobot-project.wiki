@@ -1,26 +1,42 @@
-# **irobot sumo**
+# **irobot arduino sumo**
 --------------------
 Ideja ir izveidot robotu, kas var piedalīties irobot sumo cīņās.
 
-## Piemērs
-http://www.mansrobots.lv/images/irobot_sumo.jpg
-
 Strādāšu es vienspats.
 
+## Piemērs
+![Sumo piemērs](http://www.mansrobots.lv/images/irobot_sumo.jpg)
+
+
+
 ### Ko es protu?
-Es protu modelēt, izdomāt bezjēdzīgas idejas, programmēt kodu.
+> Es protu modelēt, izdomāt bezjēdzīgas idejas, programmēt kodu.
 
 ### Ko es esmu gatavs darīt?
-Es esmu gatavs ieguldīt savu laiku, un nepadoties ja kaut kas nesanāk.
+> Es esmu gatavs ieguldīt savu laiku, un nepadoties ja kaut kas nesanāk.
 
 ### Kā es sadalīšu pienākumus?
-Visu darīšu pats, kodu, ideju ierocim(metāla plaksne kas nolaižas kad sākas cīņa), tā izveidi
+> Visu darīšu pats, kodu, ideju ierocim(metāla plaksne kas nolaižas kad sākas cīņa), tā izveidi
 
 ### kā es novēršīšu <pakaļa deg> un <viss ir slikti?> ?
-Novērsišu jautājot skolotājam, nepadodoties.
+> Novērsišu jautājot skolotājam, nepadodoties.
 
 ### Kādi ir mani riski/ manas stiprās puses?
-Mani riski ir ka es vispār neko nesapratīšu, neieguldīšu pietiekami daudz laika.
+> Mani riski ir ka es vispār neko nesapratīšu, neieguldīšu pietiekami daudz laika.
+------------------------------------------------------------------------------------
+                                                       DIENASGRĀMATA
+                                                             
+###                                                       26.03.2019
+Šodien es sapratu, ka es esmu izvēlējies grūtu tēmu, jo nav gatava koda piemēra irobot sumo robotam. Es atradu vairākus paraugus, kas man palīdzēja saprast kā programmēt irobotu, lai tas darītu to, ko es vēlos.
+
+
+
+
+
+
+                                                            
+
+
 
 
 
