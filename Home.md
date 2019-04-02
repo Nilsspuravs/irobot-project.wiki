@@ -24,7 +24,7 @@ Strādāšu es vienspats.
 ### Kādi ir mani riski/ manas stiprās puses?
 > Mani riski ir ka es vispār neko nesapratīšu, neieguldīšu pietiekami daudz laika.
 ------------------------------------------------------------------------------------
-                                                       DIENASGRĀMATA
+#                                                       DIENASGRĀMATA
                                                              
 ###                                                       26.03.2019
 Šodien es sapratu, ka es esmu izvēlējies grūtu tēmu, jo nav gatava koda piemēra irobot sumo robotam. Es atradu vairākus paraugus, kas man palīdzēja saprast kā programmēt irobotu, lai tas darītu to, ko es vēlos.
