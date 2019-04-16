@@ -35,7 +35,7 @@ Strādāšu es vienspats.
 
 --------------------------------------------------------------------------------------------------------------------------
 ### 16.04.2019
-! (https://github.com/Nilsspuravs/irobot-project/blob/master/mape/WhatsApp%20Image%202019-04-16%20at%2015.37.43%20(1).jpeg?raw=true)
+ (https://github.com/Nilsspuravs/irobot-project/blob/master/mape/WhatsApp%20Image%202019-04-16%20at%2015.37.43%20(1).jpeg?raw=true)
 
                                                             
 
