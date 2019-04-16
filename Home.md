@@ -31,14 +31,17 @@ Strādāšu es vienspats.
 
 --------------------------------------------------------------------------------------------------------------------------
 ### 02.04.2019
-Šodien es sapratu, ka esmu bik sistss galvā un nespeciāli nodedzināju arduino uno plati. Es sapratu, ka strāva ko irobots dod ārā nav regulēts. Man plāns ir izveidot voltage regulator, jeb mazu shēmu,kas uzturēs stabilu 5V spriegumu.
+Šodien es sapratu, ka esmu bik sistss galvā un nespeciāli nodedzināju arduino uno plati. Es sapratu, ka strāva ko irobots dod ārā nav regulēts. Man plāns ir izveidot voltage regulator, jeb mazu shēmu,kas uzturēs stabilu 5V spriegumu. Pārveidos neregulēto uz stabilu 5V.
 
 --------------------------------------------------------------------------------------------------------------------------
+### 09.04.2019
+Šodien es mēgīnāju lasīt robota sensora datus, bet bez panākumiem, jo ar neko tamlīdzīgu vēl nebiju strādājis. Mēģinot sataisīt visu, atkal nodzedzināju arduino plati. Man plāns ir izveidot voltage regulator, jeb mazu shēmu,kas uzturēs stabilu 5V spriegumu. Pārveidos neregulēto uz stabilu 5V.
+
 ### 16.04.2019
  ![progress](https://github.com/Nilsspuravs/irobot-project/blob/master/mape/WhatsApp%20Image%202019-04-16%20at%2015.37.43%20(1).jpeg?raw=true)
 
                                                             
-
+Šodien es izveidoju kodu ar skolotāja palīdzibu, lai robots veiktu vienkāršu uzdevumu, kad priekšēja bumpera pogas tiek nospiestas, viņš attiecīgi kaut ko izdara, šajā gadījumā pagriežas pa labi vai kreisi.
 
 
 
