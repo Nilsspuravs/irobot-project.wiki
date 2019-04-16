@@ -31,12 +31,10 @@ Strādāšu es vienspats.
 
 --------------------------------------------------------------------------------------------------------------------------
 ### 02.04.2019
+Šodien es sapratu, ka esmu bik sistss galvā un nespeciāli nodedzināju arduino uno plati. Es sapratu, ka strāva ko irobots dod ārā nav regulēts. Man plāns ir izveidot voltage regulator, jeb mazu shēmu,kas uzturēs stabilu 5V spriegumu.
 
-
-
-
-
-
+--------------------------------------------------------------------------------------------------------------------------
+### 16.04.2019
 
                                                             
 
