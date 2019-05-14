@@ -48,9 +48,9 @@ Strādāšu es vienspats.
 Šodien es mēģināju saprast, kāpēc nestrādā mans kods.
 
 ### 14.05.2019
-![progress] (https://github.com/Nilsspuravs/irobot-project/blob/master/mape/beb3923d-c180-4d1c-97ce-532e3958e68c.jpg)
+![progress](https://github.com/Nilsspuravs/irobot-project/blob/master/mape/beb3923d-c180-4d1c-97ce-532e3958e68c.jpg)
 
-Ir pagājis kāds laiciņs kopš neesmu neko šeit ierakstijis, jo man bija saspringts grfiks. Sacensības un citas lietas, tāpēc šodien esmu nolēmus uzrakstīt pilno aprakstu.
+Ir pagājis kāds laiciņš kopš neesmu neko šeit ierakstijis, jo man bija saspringts grafiks. Sacensības un citas lietas, tāpēc šodien esmu nolēmus uzrakstīt pilno aprakstu.
 
 
 
