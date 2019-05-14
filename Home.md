@@ -43,9 +43,14 @@ Strādāšu es vienspats.
                                                             
 Šodien es izveidoju kodu ar skolotāja palīdzibu, lai robots veiktu vienkāršu uzdevumu, kad priekšēja bumpera pogas tiek nospiestas, viņš attiecīgi kaut ko izdara, šajā gadījumā pagriežas pa labi vai kreisi.
 
+### 23.04.2019
 
+Šodien es mēģināju saprast, kāpēc nestrādā mans kods.
 
+### 14.05.2019
+![progress] (https://github.com/Nilsspuravs/irobot-project/blob/master/mape/beb3923d-c180-4d1c-97ce-532e3958e68c.jpg)
 
+Ir pagājis kāds laiciņs kopš neesmu neko šeit ierakstijis, jo man bija saspringts grfiks. Sacensības un citas lietas, tāpēc šodien esmu nolēmus uzrakstīt pilno aprakstu.
 
 
 
