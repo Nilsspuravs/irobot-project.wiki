@@ -50,8 +50,9 @@ Strādāšu es vienspats.
 ### 14.05.2019
 ![progress](https://github.com/Nilsspuravs/irobot-project/blob/master/mape/beb3923d-c180-4d1c-97ce-532e3958e68c.jpg)
 
-Ir pagājis kāds laiciņš kopš neesmu neko šeit ierakstijis, jo man bija saspringts grafiks. Sacensības un citas lietas, tāpēc šodien esmu nolēmus uzrakstīt pilno aprakstu.
-
+Ir pagājis kāds laiciņš kopš neesmu neko šeit ierakstījis, jo man bija saspringts grafiks. Sacensības un citas lietas, tāpēc šodien esmu nolēmis uzrakstīt pilno aprakstu.
+![progress](https://github.com/Nilsspuravs/irobot-project/blob/master/mape/ce4c289c-d68a-452c-9a8d-54120a69ae1e.jpg)
+Šeit ir redzama arduino nano plate, ko pats izveidoju. Kā arī lāpsta. Sīkāk...(skatīt mapi: kods)
 
 
 
