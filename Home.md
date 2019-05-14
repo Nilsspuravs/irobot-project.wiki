@@ -53,7 +53,8 @@ Strādāšu es vienspats.
 Ir pagājis kāds laiciņš kopš neesmu neko šeit ierakstījis, jo man bija saspringts grafiks. Sacensības un citas lietas, tāpēc šodien esmu nolēmis uzrakstīt pilno aprakstu.
 ![progress](https://github.com/Nilsspuravs/irobot-project/blob/master/mape/ce4c289c-d68a-452c-9a8d-54120a69ae1e.jpg)
 Šeit ir redzama arduino nano plate, ko pats izveidoju. Kā arī lāpsta. Sīkāk...(skatīt mapi: kods)
-
-
+--------------------------------------------------------------------------------------------------------------------------
+![progress](https://github.com/Nilsspuravs/irobot-project/blob/master/mape/61980e38-1930-4481-bd18-702657433619.jpg)
+Šī ir lāpsta, kas ir ar gan 3d printētām deaļām, gan ifrēzētām.
 
 
